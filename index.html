@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salt n' Crips — Anime-Style Kettle Cooked Potato Chips</title>
+  <meta name="description" content="Crunch with Main Character Energy! Discover Salt n' Crips' 10 epic, limited-batch anime flavor drops.">
+
+  <!-- Fonts & icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="code/styles/reset.css">
+  <link rel="stylesheet" href="code/styles/base.css">
+  <link rel="stylesheet" href="code/styles/extended.css">
+  <link rel="stylesheet" href="code/styles/media.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       NAVIGATION
+       ====================================================================== -->
+  <nav class="navbar" id="navbar">
+    <a class="nav-brand" href="#hero">
+      <img src="assets/images/logo.png" alt="Salt n' Crips logo" class="nav-logo">
+      <span class="nav-title">Salt n' Crips</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#hero" class="nav-link is-active">Home</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#flavors" class="nav-link">Flavors</a>
+      <a href="#featured" class="nav-link">Monthly Drop</a>
+      <a href="#quiz" class="nav-link">Flavor Quiz</a>
+      <a href="#newsletter" class="nav-cta">Crunch Club</a>
+    </div>
+  </nav>
+
+  <!-- ======================================================================
+       HERO
+       ====================================================================== -->
+  <section class="hero" id="hero">
+    <div class="parallax-bg" aria-hidden="true"></div>
+    <div class="sunburst" aria-hidden="true"></div>
+
+    <div class="floating-chip floating-chip-1" aria-hidden="true"><i class="fa-solid fa-circle-notch"></i></div>
+    <div class="floating-chip floating-chip-2" aria-hidden="true"><i class="fa-solid fa-certificate"></i></div>
+    <div class="floating-chip floating-chip-3" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+    <div class="floating-chip floating-chip-4" aria-hidden="true"><i class="fa-solid fa-bolt"></i></div>
+
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-tagline">🔥 Monthly Flavor Revolution</span>
+        <h1 class="hero-title">Crunch with<br><span>Main Character</span> Energy</h1>
+        <p class="hero-desc">The snack that hits different. Hand-crafted kettle cooked potato chips bursting with authentic anime flavor drops. Small batches, big crunch, legendary taste.</p>
+        <div class="hero-btns">
+          <a href="#flavors" class="btn-primary">Explore Flavors <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a href="#quiz" class="btn-secondary">Find Your Taste <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-bag-wrapper">
+          <div class="badge-monthly">New Drop!</div>
+          <img src="assets/images/hothoney.png" alt="Salt n' Crips Hot Honey bag" class="hero-bag">
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       BRAND STATS
+       ====================================================================== -->
+  <section class="brand-intro reveal">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-fire-flame-curry" aria-hidden="true"></i></div>
+        <div class="stat-number">10+</div>
+        <div class="stat-title">Signature Flavors</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-bowl-food" aria-hidden="true"></i></div>
+        <div class="stat-number">100%</div>
+        <div class="stat-title">Kettle Cooked</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></div>
+        <div class="stat-number">Every Month</div>
+        <div class="stat-title">New Limited Batch</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       GALLERY SLIDESHOW — continuous flavor rotation
+       ====================================================================== -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header reveal">
+      <span class="section-tag">🎞 The Lineup</span>
+      <h2 class="section-title">Bag Gallery in Motion</h2>
+      <p class="section-desc">Ten bags, one endless crunch. The gallery rotates through every flavor in the lineup, non-stop.</p>
+    </div>
+
+    <div class="gallery-frame reveal" id="galleryFrame" role="region" aria-label="Flavor bag gallery">
+      <button class="gallery-arrow gallery-arrow-prev" id="galleryPrev" type="button" aria-label="Previous flavor">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+      </button>
+
+      <div class="gallery-stage" id="galleryStage">
+        <div class="gallery-slide" data-pos="0" data-flavor="Hot Honey" data-tag="Sweet Heat" data-note="Clover honey meets a habanero sting.">
+          <img src="assets/images/hothoney.png" alt="Hot Honey bag" loading="lazy">
+        </div>
+        <div class="gallery-slide" data-pos="1" data-flavor="Jalapeño" data-tag="Zesty Spice" data-note="Crisp garden jalapeño with a sharp pop of heat.">
+          <img src="assets/images/jalapeno.png" alt="Jalapeño bag" loading="lazy">
+        </div>
+        <div class="gallery-slide" data-pos="2" data-flavor="Buffalo" data-tag="Hot & Fiery" data-note="Vinegar-kicked cayenne with smoky wing depth.">
+          <img src="assets/images/buffalo.png" alt="Buffalo bag" loading="lazy">
+        </div>
+        <div class="gallery-slide" data-pos="-2" data-flavor="Cajun" data-tag="Spicy Bayou" data-note="Louisiana spice, garlic and cayenne depth.">
+          <img src="assets/images/cajun.png" alt="Cajun bag" loading="lazy">
+        </div>
+        <div class="gallery-slide" data-pos="-1" data-flavor="Ranch" data-tag="Creamy" data-note="Cool buttermilk herbs with a tangy finish.">
+          <img src="assets/images/ranch.png" alt="Ranch bag" loading="lazy">
+        </div>
+        <div class="gallery-slide" data-pos="3" data-flavor="Cheddar" data-tag="Cheesy" data-note="Sharp aged cheddar on golden kettle chips.">
+          <img src="assets/images/cheddar.png" alt="Cheddar bag" loading="lazy">
+        </div>
+        <div class="gallery-slide" data-pos="4" data-flavor="Parmesan" data-tag="Aged Cheese" data-note="Nutty Italian Parmesan with cracked pepper.">
+          <img src="assets/images/parmesan.png" alt="Parmesan bag" loading="lazy">
+        </div>
+        <div class="gallery-slide" data-pos="-3" data-flavor="BBQ" data-tag="Smoky" data-note="Sweet hickory smoke and brown sugar glaze.">
+          <img src="assets/images/bbq.png" alt="BBQ bag" loading="lazy">
+        </div>
+        <div class="gallery-slide" data-pos="-4" data-flavor="Onion" data-tag="Savory" data-note="Sweet toasted onion with scallion cream.">
+          <img src="assets/images/onion.png" alt="Onion bag" loading="lazy">
+        </div>
+        <div class="gallery-slide" data-pos="5" data-flavor="Garlic &amp; Herbs" data-tag="Herbal" data-note="Roasted garlic, rosemary and parsley.">
+          <img src="assets/images/garlicherbs.png" alt="Garlic and Herbs bag" loading="lazy">
+        </div>
+      </div>
+
+      <button class="gallery-arrow gallery-arrow-next" id="galleryNext" type="button" aria-label="Next flavor">
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="gallery-caption is-pop" id="galleryCaption" aria-live="polite">
+      <span class="gallery-caption-tag" id="galleryTag">Sweet Heat</span>
+      <h3 class="gallery-caption-title" id="galleryName">Hot Honey</h3>
+      <p class="gallery-caption-note" id="galleryNote">Clover honey meets a habanero sting.</p>
+    </div>
+
+    <div class="gallery-dots" id="galleryDots"></div>
+  </section>
+
+  <!-- ======================================================================
+       FLAVORS SHOWCASE
+       ====================================================================== -->
+  <section class="flavors-section" id="flavors">
+    <div class="section-header reveal">
+      <span class="section-tag">✨ The Roster</span>
+      <h2 class="section-title">Choose Your Flavor Fighter</h2>
+      <p class="section-desc">From creamy ranch to fiery buffalo and savory garlic herbs, explore our full anime series lineup.</p>
+    </div>
+
+    <div class="filter-container reveal" role="group" aria-label="Filter flavors">
+      <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Flavors</button>
+      <button class="filter-btn" type="button" data-filter="spicy" aria-pressed="false">Spicy &amp; Fire</button>
+      <button class="filter-btn" type="button" data-filter="savory" aria-pressed="false">Savory &amp; Herb</button>
+      <button class="filter-btn" type="button" data-filter="cheese" aria-pressed="false">Cheesy &amp; Cream</button>
+    </div>
+
+    <div class="flavors-grid reveal">
+
+      <article class="flavor-card accent-blue" data-category="cheese">
+        <div class="card-badge">Creamy</div>
+        <div class="bag-container">
+          <img src="assets/images/ranch.png" alt="Ranch potato chips bag" class="bag-img" loading="lazy">
+        </div>
+        <div class="flavor-info">
+          <div class="flavor-brand">Salt n' Crips</div>
+          <h3 class="flavor-title">Ranch</h3>
+          <p class="flavor-desc">Cool, creamy buttermilk herbs with a tangy zest that levels up every bite.</p>
+          <div class="flavor-meta">
+            <div class="flavor-heat">
+              <span class="flavor-heat-label">Spice:</span>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+            </div>
+            <a href="#featured" class="btn-card-cta">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="flavor-card accent-red" data-category="spicy">
+        <div class="card-badge">Hot &amp; Fiery</div>
+        <div class="bag-container">
+          <img src="assets/images/buffalo.png" alt="Buffalo potato chips bag" class="bag-img" loading="lazy">
+        </div>
+        <div class="flavor-info">
+          <div class="flavor-brand">Salt n' Crips</div>
+          <h3 class="flavor-title">Buffalo</h3>
+          <p class="flavor-desc">Tangy, vinegar-kicked cayenne heat with deep smoky buffalo wing flavor.</p>
+          <div class="flavor-meta">
+            <div class="flavor-heat">
+              <span class="flavor-heat-label">Spice:</span>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+            </div>
+            <a href="#featured" class="btn-card-cta">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="flavor-card accent-gold" data-category="cheese">
+        <div class="card-badge">Cheesy</div>
+        <div class="bag-container">
+          <img src="assets/images/cheddar.png" alt="Cheddar potato chips bag" class="bag-img" loading="lazy">
+        </div>
+        <div class="flavor-info">
+          <div class="flavor-brand">Salt n' Crips</div>
+          <h3 class="flavor-title">Cheddar</h3>
+          <p class="flavor-desc">Rich, sharp aged cheddar dusted thickly over crunchy kettle golden chips.</p>
+          <div class="flavor-meta">
+            <div class="flavor-heat">
+              <span class="flavor-heat-label">Spice:</span>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+            </div>
+            <a href="#featured" class="btn-card-cta">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="flavor-card accent-cajun" data-category="spicy">
+        <div class="card-badge">Spicy Bayou</div>
+        <div class="bag-container">
+          <img src="assets/images/cajun.png" alt="Cajun potato chips bag" class="bag-img" loading="lazy">
+        </div>
+        <div class="flavor-info">
+          <div class="flavor-brand">Salt n' Crips</div>
+          <h3 class="flavor-title">Cajun</h3>
+          <p class="flavor-desc">Bold Louisiana spices, crawfish kick, cayenne, and rich garlic bayou depth.</p>
+          <div class="flavor-meta">
+            <div class="flavor-heat">
+              <span class="flavor-heat-label">Spice:</span>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+            </div>
+            <a href="#featured" class="btn-card-cta">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="flavor-card accent-bbq" data-category="savory">
+        <div class="card-badge">Smoky</div>
+        <div class="bag-container">
+          <img src="assets/images/bbq.png" alt="BBQ potato chips bag" class="bag-img" loading="lazy">
+        </div>
+        <div class="flavor-info">
+          <div class="flavor-brand">Salt n' Crips</div>
+          <h3 class="flavor-title">BBQ</h3>
+          <p class="flavor-desc">Sweet, smoky hickory pit BBQ flavor with caramelized brown sugar depth.</p>
+          <div class="flavor-meta">
+            <div class="flavor-heat">
+              <span class="flavor-heat-label">Spice:</span>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+            </div>
+            <a href="#featured" class="btn-card-cta">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="flavor-card accent-green" data-category="savory">
+        <div class="card-badge">Herbal</div>
+        <div class="bag-container">
+          <img src="assets/images/garlicherbs.png" alt="Garlic and Herbs potato chips bag" class="bag-img" loading="lazy">
+        </div>
+        <div class="flavor-info">
+          <div class="flavor-brand">Salt n' Crips</div>
+          <h3 class="flavor-title">Garlic &amp; Herbs</h3>
+          <p class="flavor-desc">Roasted garlic cloves, rosemary, parsley, and savory Mediterranean herbs.</p>
+          <div class="flavor-meta">
+            <div class="flavor-heat">
+              <span class="flavor-heat-label">Spice:</span>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+            </div>
+            <a href="#featured" class="btn-card-cta">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="flavor-card accent-gold" data-category="spicy">
+        <div class="card-badge">Sweet Heat</div>
+        <div class="bag-container">
+          <img src="assets/images/hothoney.png" alt="Hot Honey potato chips bag" class="bag-img" loading="lazy">
+        </div>
+        <div class="flavor-info">
+          <div class="flavor-brand">Salt n' Crips</div>
+          <h3 class="flavor-title">Hot Honey</h3>
+          <p class="flavor-desc">Rich sweet clover honey balanced with a sharp, tingling habanero sting.</p>
+          <div class="flavor-meta">
+            <div class="flavor-heat">
+              <span class="flavor-heat-label">Spice:</span>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+            </div>
+            <a href="#featured" class="btn-card-cta">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="flavor-card accent-green" data-category="spicy">
+        <div class="card-badge">Zesty Spice</div>
+        <div class="bag-container">
+          <img src="assets/images/jalapeno.png" alt="Jalapeño potato chips bag" class="bag-img" loading="lazy">
+        </div>
+        <div class="flavor-info">
+          <div class="flavor-brand">Salt n' Crips</div>
+          <h3 class="flavor-title">Jalapeño</h3>
+          <p class="flavor-desc">Crisp, zesty garden jalapeño peppers with that sharp, authentic pop-heat.</p>
+          <div class="flavor-meta">
+            <div class="flavor-heat">
+              <span class="flavor-heat-label">Spice:</span>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+            </div>
+            <a href="#featured" class="btn-card-cta">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="flavor-card accent-onion" data-category="savory">
+        <div class="card-badge">Savory</div>
+        <div class="bag-container">
+          <img src="assets/images/onion.png" alt="Onion potato chips bag" class="bag-img" loading="lazy">
+        </div>
+        <div class="flavor-info">
+          <div class="flavor-brand">Salt n' Crips</div>
+          <h3 class="flavor-title">Onion</h3>
+          <p class="flavor-desc">Sweet toasted Vidalia onion notes with chopped scallion and savory cream.</p>
+          <div class="flavor-meta">
+            <div class="flavor-heat">
+              <span class="flavor-heat-label">Spice:</span>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+            </div>
+            <a href="#featured" class="btn-card-cta">Details</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="flavor-card accent-cream" data-category="cheese">
+        <div class="card-badge">Aged Cheese</div>
+        <div class="bag-container">
+          <img src="assets/images/parmesan.png" alt="Parmesan potato chips bag" class="bag-img" loading="lazy">
+        </div>
+        <div class="flavor-info">
+          <div class="flavor-brand">Salt n' Crips</div>
+          <h3 class="flavor-title">Parmesan</h3>
+          <p class="flavor-desc">Nutty, deeply savory aged Italian Parmesan with a pinch of fresh black pepper.</p>
+          <div class="flavor-meta">
+            <div class="flavor-heat">
+              <span class="flavor-heat-label">Spice:</span>
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+              <i class="fa-solid fa-fire is-off" aria-hidden="true"></i>
+            </div>
+            <a href="#featured" class="btn-card-cta">Details</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       FEATURE BANNER (HOT HONEY DROP)
+       ====================================================================== -->
+  <section class="feature-banner" id="featured">
+    <div class="feature-parallax-bg" aria-hidden="true"></div>
+    <div class="feature-container reveal">
+      <div class="feature-img-box">
+        <div class="feature-img-glow" aria-hidden="true"></div>
+        <span class="feature-badge-corner">Limited Drop</span>
+        <img src="assets/images/hothoney.png" alt="Hot Honey limited edition bag" class="feature-bag" loading="lazy">
+      </div>
+      <div class="feature-content">
+        <span class="feature-label">🍯 Now in Rotation</span>
+        <h2 class="feature-title">Hot Honey<br>Sweet Sting Edition</h2>
+        <p class="feature-desc">When sweet clover honey collides with fiery habanero heat, you get the ultimate snack dichotomy. Crafted in small kettle batches with genuine natural seasoning dust.</p>
+        <div class="feature-perks">
+          <div class="feature-perk"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Authentic Clover Honey Infusion</div>
+          <div class="feature-perk"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Real Habanero &amp; Chili Pepper Sting</div>
+          <div class="feature-perk"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Slow Kettle Cooked Thick-Cut Potatoes</div>
+        </div>
+        <a href="#newsletter" class="btn-primary">Claim Your Bag <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       FLAVOR PERSONALITY QUIZ
+       ====================================================================== -->
+  <section class="quiz-section" id="quiz">
+    <div class="section-header reveal">
+      <span class="section-tag">🧠 The Crunch Matchmaker</span>
+      <h2 class="section-title">What's Your Flavor Personality?</h2>
+      <p class="section-desc">Take our quick 3-question anime personality quiz to discover your ultimate chip destiny.</p>
+    </div>
+
+    <div class="quiz-card reveal">
+      <div class="quiz-progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="33">
+        <div class="quiz-progress-bar" id="quizProgress"></div>
+      </div>
+
+      <div id="quizContent">
+        <h3 class="quiz-question" id="quizQuestion">How do you handle heat?</h3>
+        <div class="quiz-options" id="quizOptions"></div>
+      </div>
+
+      <div class="quiz-result" id="quizResult">
+        <img id="resultImg" src="assets/images/hothoney.png" alt="Hot Honey bag" class="result-bag">
+        <h3 class="result-title" id="resultName">Hot Honey</h3>
+        <p class="result-desc" id="resultDesc">You like a wild mix of sweet charm and a sudden fiery kick. Hot Honey is your soulmate snack.</p>
+        <button class="btn-primary" id="quizRetake" type="button">Retake Quiz <i class="fa-solid fa-rotate-right" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       NEWSLETTER
+       ====================================================================== -->
+  <section class="newsletter-section" id="newsletter">
+    <div class="newsletter-box reveal">
+      <h2 class="newsletter-title">Join the <span>Crunch Club</span></h2>
+      <p class="newsletter-desc">Be the first to unlock monthly limited-edition anime flavor drops, member-only merch, and exclusive discounts.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <label class="visually-hidden" for="email">Email address</label>
+        <input type="email" class="newsletter-input" id="email" name="email" placeholder="Enter your email for monthly drops..." required>
+        <button type="submit" class="newsletter-btn">Join Club <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+      </form>
+      <p class="newsletter-message" id="newsletterMessage" role="status"></p>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col-brand">
+        <h3>Salt n' Crips</h3>
+        <p>Crunch with Main Character Energy. Hand-crafted, monthly limited-batch anime flavor potato chips.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" class="social-icon" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+          <a href="#" class="social-icon" aria-label="Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Flavors</h4>
+        <ul class="footer-links">
+          <li><a href="#flavors">The Roster</a></li>
+          <li><a href="#gallery">Bag Gallery</a></li>
+          <li><a href="#featured">Featured Drop</a></li>
+          <li><a href="#flavors">Spicy Lineup</a></li>
+          <li><a href="#flavors">Cheesy Classics</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="#">About Salt n' Crips</a></li>
+          <li><a href="#">Our Process</a></li>
+          <li><a href="#">Store Locator</a></li>
+          <li><a href="#">Wholesale / Stockists</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul class="footer-links">
+          <li><a href="#">Contact SnC</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Terms &amp; Privacy</a></li>
+          <li><a href="#">Crunch Club Perks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Salt n' Crips Co. All rights reserved. Designed for true flavor seekers.</p>
+      <p>Made in Crunchville, CA</p>
+    </div>
+  </footer>
+
+  <script src="code/js/app.js"></script>
+</body>
+</html>
